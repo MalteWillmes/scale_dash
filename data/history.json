@@ -2601,16 +2601,16 @@
   {
     "date": "2026-12-02",
     "sw1Required": 12051,
-    "sw1Analyzed": 2688,
+    "sw1Analyzed": 2690,
     "sw1Excess": 1097,
     "sw2Required": 11630,
-    "sw2Analyzed": 2341,
+    "sw2Analyzed": 2346,
     "sw2Excess": 841,
     "sw1NinaRequired": 9644,
-    "sw1NinaAnalyzed": 2349,
+    "sw1NinaAnalyzed": 2351,
     "sw1NinaExcess": 759,
     "sw2NinaRequired": 9162,
-    "sw2NinaAnalyzed": 2101,
+    "sw2NinaAnalyzed": 2106,
     "sw2NinaExcess": 658,
     "sw1RbRequired": 2427,
     "sw1RbAnalyzed": 339,
@@ -2618,8 +2618,8 @@
     "sw2RbRequired": 2488,
     "sw2RbAnalyzed": 240,
     "sw2RbExcess": 183,
-    "sw1OperatorNew": 699,
-    "sw2OperatorNew": 732,
+    "sw1OperatorNew": 701,
+    "sw2OperatorNew": 737,
     "regions": {
       "Midt": {
         "sw1Required": 3362,
@@ -2689,16 +2689,16 @@
       },
       "Vest": {
         "sw1Required": 2862,
-        "sw1Analyzed": 368,
+        "sw1Analyzed": 370,
         "sw1Excess": 341,
         "sw2Required": 2917,
-        "sw2Analyzed": 269,
+        "sw2Analyzed": 274,
         "sw2Excess": 184,
         "sw1NinaRequired": 1102,
-        "sw1NinaAnalyzed": 29,
+        "sw1NinaAnalyzed": 31,
         "sw1NinaExcess": 3,
         "sw2NinaRequired": 1151,
-        "sw2NinaAnalyzed": 29,
+        "sw2NinaAnalyzed": 34,
         "sw2NinaExcess": 1,
         "sw1RbRequired": 1780,
         "sw1RbAnalyzed": 339,
@@ -2706,8 +2706,8 @@
         "sw2RbRequired": 1786,
         "sw2RbAnalyzed": 240,
         "sw2RbExcess": 183,
-        "sw1OperatorNew": 32,
-        "sw2OperatorNew": 30
+        "sw1OperatorNew": 34,
+        "sw2OperatorNew": 35
       }
     }
   }
